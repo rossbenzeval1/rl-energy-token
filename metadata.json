@@ -1,1 +1,10 @@
-
+{
+  "name": "RL-ENERGY",
+  "symbol": "rle",
+  "description": "An automated financial interface that turns your physical receipts and utility bills into blockchain-verified proof of purchase.",
+  "decimals": 8,
+  "address": "1Ee4FLRyLWEhmhGZzwiRe82yXtJmq5J7yJ",
+  "logo": "logo.png",
+  "website": "https://rl-energy.netlify.app",
+  "has_allowances": true
+}
